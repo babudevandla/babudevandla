@@ -1,90 +1,142 @@
-<h3 align="center">
-  Welcome to Lakshman Babu Devandla's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
+<!-- ===================== HEADER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Lakshman%20Babu%20Devandla&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Technical%20Lead%20Engineer%20%E2%80%A2%20Java%20Backend%20Architect%20%E2%80%A2%20Founder%20of%20Spiroware&descSize=17&descAlignY=58&animation=fadeIn" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Exo+2&size=24&pause=1000&color=CD4794&center=true&vCenter=true&random=true&width=435&lines=Technical+Lead+Engineer;Always+learning+new+things!" alt="Typing SVG" /></a>
-</p> 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B+I'm+Babu;Technical+Lead+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Java+%E2%98%95+%7C+Spring+Boot+%F0%9F%8D%83+%7C+Microservices;Docker+%F0%9F%90%B3+%7C+Kubernetes+%E2%8E%88+%7C+Cloud+%E2%98%81%EF%B8%8F;Building+Spiroware+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-<h3 align="left"><a href="#" target="_blank" rel="noreferrer">
-	<img src="https://komarev.com/ghpvc/?username=babudevandla&label=Profile%20views&color=green&style=plastic" alt="babudevandla" /></a>
-	<img src="https://img.shields.io/github/stars/babudevandla" alt="babudevandla" /></a>
-	<img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/babudevandla&style=flat" alt="babudevandla" /></a>
-</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/babu-devandla-192257152/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.spiroware.com"><img src="https://img.shields.io/badge/Spiroware-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:devandlababu.sg@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=babudevandla&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge" />
+</p>
 
-- 🏢 I'm been Software Developer for over 10 years and I'm always learning and always improving!
+<!-- ===================== ABOUT ===================== -->
+<h2>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" />
+  About Me
+</h2>
 
-- 🌐 My goals are to help people achieve their dreams and make websites and software that people find useful.
-- ⚡ Passion for learning languages and tech. Valued team player, known for collaboration and group effectiveness.
-- 💬 Ask me about my experience with <strong>Java, Spring Boot, Spring Security, Spring Data JPA, Restful API's, Microservices, Docker, Kubernetes, Apache Kafka, MongoDB & Web Development </strong>.
-- 📩 Feel free to reach me at devandlababu.sg@gmail.com.
+<table>
+<tr>
+<td width="58%" valign="top">
 
+```java
+public class BabuDevandla {
 
-### Connect with Me :
+    String role       = "Technical Lead Engineer";
+    String basedIn    = "Singapore 🇸🇬";
+    int    experience = 10;  // years and counting
+    String venture    = "Spiroware 🚀";
 
-<a href="https://www.linkedin.com/in/babu-devandla-192257152/" target="_blank"><img src="https://img.shields.io/badge/-Lakshman Babu%20Devandla-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
+    String[] backend  = { "Java", "Spring Boot", "Spring Security",
+                          "Spring Data JPA", "REST APIs", "Kafka" };
+    String[] devops   = { "Docker", "Kubernetes", "Helm",
+                          "GCP", "Azure" };
+    String[] learning = { "Spring AI", "Real-time Notifications" };
 
-## 🛠 &nbsp;Tech Stack
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java)&nbsp;
-![Spring](https://img.shields.io/badge/-Spring-05122A?style=flat&logo=Spring)&nbsp;
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-05122A?style=flat&logo=Spring%20Boot)&nbsp;
-![Hibernate](https://img.shields.io/badge/-Hibernate-05122A?style=flat&logo=Hibernate)&nbsp;
-![Rest API's](https://img.shields.io/badge/-Restful%20Webservices-05122A?style=flat&logo=Restful%20Webservices)&nbsp;
-![Rest API's](https://img.shields.io/badge/-Spring%20Data%20JPA-05122A?style=flat&logo=Spring%20Data%20JPA)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=MySQL)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=MongoDB)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker)&nbsp;
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=Kubernetes)&nbsp;
-![Helm](https://img.shields.io/badge/-Helm-05122A?style=flat&logo=helm)&nbsp;
-![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-05122A?style=flat&logo=Apache%20Kafka)&nbsp;
-![Swagger](https://img.shields.io/badge/-Swagger%20-05122A?style=flat&logo=Swagger)&nbsp;
-![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-05122A?style=flat&logo=Google%20Cloud)&nbsp;
-![Apache Maven](https://img.shields.io/badge/-Apache%20Maven-05122A?style=flat&logo=Apache%20maven)&nbsp;
-![Gradle](https://img.shields.io/badge/-Gradle-05122A?style=flat&logo=Gradle)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Thymeleaf](https://img.shields.io/badge/-Thymeleaf-05122A?style=flat&logo=Thymeleaf)
-![IntelliJ IDE](https://img.shields.io/badge/IntelliJ-05122A?style=flat&logo=jetbrains&logoColor=007ACC)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![GITLab](https://img.shields.io/badge/-gitlab-05122A?style=flat&logo=gitlab)&nbsp;
-![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux)&nbsp;
-![Apache Tomcat](https://img.shields.io/badge/-Apache%20Tomcat-05122A?style=flat&logo=apache%20tomcat)&nbsp;
-![Redis](https://img.shields.io/badge/-Redis-05122A?style=flat&logo=Redis)&nbsp;
-![Hazelcast](https://img.shields.io/badge/-Hazelcast-05122A?style=flat&logo=Hazelcast)&nbsp;
-![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-05122A?style=flat&logo=Elasticsearch)&nbsp;
-![Cucumber](https://img.shields.io/badge/-Cucumber-05122A?style=flat&logo=Cucumber)&nbsp;
-![JUnit](https://img.shields.io/badge/-Junit-05122A?style=flat&logo=Junit)&nbsp;
-![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-05122A?style=flat&logo=Azure%20DevOps)&nbsp;
-![Microsoft Azure](https://img.shields.io/badge/-microsoft%20azure-05122A?style=flat&logo=microsoft%20azure)&nbsp;
+    String motto() {
+        return "Always learning. Always improving.";
+    }
+}
+```
 
-## 🙋‍♂️ Support
+</td>
+<td width="42%" valign="top" align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding" />
+  <br/><br/>
+  <p>
+    🎯 Building software people <b>genuinely find useful</b><br/>
+    🤝 Team player who values <b>collaboration</b><br/>
+    💬 Ask me about <b>Java, Microservices & Cloud</b><br/>
+    📫 <b>devandlababu.sg@gmail.com</b>
+  </p>
+</td>
+</tr>
+</table>
 
-💙 If you like this project, give it a ⭐ and share it with friends!
+<!-- ===================== TECH STACK ===================== -->
+<h2>🛠️ Tech Arsenal</h2>
 
-## 🤗 Contributing
+<p align="center"><b>Languages & Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,py,js,kafka,tomcat,maven,gradle&perline=8" />
+</p>
 
-Contributions are welcome! Feel free to open an issue or submit a pull request if you have a way to improve this project.
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css,bootstrap&perline=8" />
+</p>
 
-Make sure your request is meaningful and you have tested the app locally before submitting a pull request.
+<p align="center"><b>Databases & Search</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,elasticsearch&perline=8" />
+</p>
 
+<p align="center"><b>DevOps & Cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,azure,linux,git,github,gitlab&perline=8" />
+</p>
 
-## 📊 &nbsp;GitHub Stats
+<p align="center"><b>Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=idea,vscode,postman&perline=8" />
+</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=babudevandla&theme=react&hide_border=true)
+<!-- ===================== PROJECTS ===================== -->
+<h2>🚀 Featured Projects</h2>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=babudevandla&show_icons=true&count_private=true&hide_border=true&title_color=44FF00&icon_color=44FF00&text_color=c9d1d9&bg_color=0d1117)
+<p align="center">
+  <a href="https://github.com/babudevandla/armonexus-smart-quiz"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=armonexus-smart-quiz&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/babudevandla/push-notification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=push-notification&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/babudevandla/demo_bank_service"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=demo_bank_service&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/babudevandla/Online-Banking"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=Online-Banking&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/babudevandla/spring-oauth2-socialmedia-login"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=spring-oauth2-socialmedia-login&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/babudevandla/springboot3-jwt-authentication"><img src="https://github-readme-stats.vercel.app/api/pin/?username=babudevandla&repo=springboot3-jwt-authentication&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=babudevandla&layout=compact&hide_border=true&title_color=44FF00&text_color=c9d1d9&bg_color=0d1117)
+<details>
+<summary><b>📂 More repositories</b></summary>
+<br/>
 
-![Babudevandla's Github Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=babudevandla&theme=tokyo-night)
+| | Repository | What it is |
+|:-:|---|---|
+| 🧩 | [microservices_demo](https://github.com/babudevandla/microservices_demo) | Microservices starter with Spring Boot Admin monitoring |
+| 📨 | [kafka-producer](https://github.com/babudevandla/kafka-producer) · [kafka-consumer](https://github.com/babudevandla/kafka-consumer) | Apache Kafka producer & consumer demos |
+| 📘 | [springboot-restapi-swagger-doc](https://github.com/babudevandla/springboot-restapi-swagger-doc) | REST API with Swagger documentation |
+| 🤖 | [SpringBoot-AI](https://github.com/babudevandla/SpringBoot-AI) | Exploring Spring AI |
+| 🧠 | [Interview_programs](https://github.com/babudevandla/Interview_programs) | Core Java interview coding problems |
+| 🐍 | [Python_course](https://github.com/babudevandla/Python_course) | Python library practice |
 
-<div>
-  <img height="160" width="440" alt="Babu Devandla's github summary stats" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=babudevandla" />
-  <img height="160" width="212" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=babudevandla&theme=default&utcOffset=8" />
-</div>
+</details>
+
+<!-- ===================== STATS ===================== -->
+<h2>📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=babudevandla&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babudevandla&layout=donut-vertical&langs_count=6&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=babudevandla&theme=tokyonight&hide_border=true&background=1A1B27" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=babudevandla&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+<h2>🏆 Trophies</h2>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=babudevandla&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <i>⭐ Thanks for stopping by! Feel free to explore my repositories. ⭐</i>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
