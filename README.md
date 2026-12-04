@@ -1,5 +1,5 @@
 <!-- ============================== HEADER ============================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Lakshman%20Babu%20Devandla&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Technical%20Lead%20Engineer%20%E2%80%A2%20Java%20Backend%20%E2%80%A2%20Founder%20of%20Spiroware&descSize=18&descAlignY=62&animation=twinkling&stroke=7F5AF0&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7F5AF0&height=250&section=header&text=Lakshman%20Babu%20Devandla&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Technical%20Lead%20Engineer%20%E2%80%A2%20Java%20Backend%20%E2%80%A2%20Founder%20of%20Spiroware&descSize=18&descAlignY=55&descColor=E0DEFF&animation=fadeIn" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -286,4 +286,4 @@ public class BabuDevandla {
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=2CB67D&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Star+a+repo+if+you+like+it;Let's+build+something+great+together+%F0%9F%A4%9D" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:302b63,100:0f0c29&height=130&section=footer" />
