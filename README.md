@@ -3,7 +3,7 @@
  
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=700&color=7F5AF0&center=true&vCenter=true&width=760&lines=Hi+there+%F0%9F%91%8B+I'm+Babu+Devandla;Technical+Lead+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;10%2B+Years+Building+Backend+Systems;Java+%E2%98%95+%E2%80%A2+Spring+Boot+%F0%9F%8D%83+%E2%80%A2+Microservices;Docker+%F0%9F%90%B3+%E2%80%A2+Kubernetes+%E2%8E%88+%E2%80%A2+Cloud+%E2%98%81%EF%B8%8F;Founder+of+Spiroware+%F0%9F%9A%80;Based+in+Singapore+%F0%9F%87%B8%F0%9F%87%AC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=700&color=7F5AF0&center=true&vCenter=true&width=760&lines=Hi+there+%F0%9F%91%8B+I'm+Babu+Devandla;Technical+Lead+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;10%2B+Years+Building+Backend+Systems;Java+%E2%98%95+%E2%80%A2+Spring+Boot+%F0%9F%8D%83+%E2%80%A2+Microservices;Docker+%F0%9F%90%B3+%E2%80%A2+Kubernetes+%E2%8E%88+%E2%80%A2+Cloud+%E2%98%81%EF%B8%8F;Founder+of+ArmoNexus+%F0%9F%9A%80;Based+in+Singapore+%F0%9F%87%B8%F0%9F%87%AC" alt="Typing SVG" />
   </a>
 </p>
  
@@ -37,7 +37,7 @@ public class BabuDevandla {
     String role       = "Technical Lead Engineer";
     String location   = "Singapore 🇸🇬";
     int    experience = 10;          // years +
-    String venture    = "Spiroware 🚀";
+    String venture    = "ArmoNexus 🚀";
  
     String[] backend  = { "Java", "Spring Boot",
                           "Spring Security", "JPA",
@@ -63,7 +63,7 @@ public class BabuDevandla {
 | 🏢 **Role** | Technical Lead Engineer |
 | 📍 **Based in** | Singapore |
 | ⏳ **Experience** | 10+ years |
-| 🚀 **Venture** | [Spiroware](https://www.spiroware.com) |
+| 🚀 **Venture** | [ArmoNexus](https://www.armonexus.com/) |
 | 🌱 **Learning** | Spring AI |
 | 📫 **Email** | devandlababu.sg@gmail.com |
  
